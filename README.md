@@ -2,11 +2,6 @@
 
 NORYEL MARCEL v2.0 🤖❤️
 
-https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg
-https://img.shields.io/badge/Python-3.9%2B-blue.svg
-https://img.shields.io/badge/ROS%202-Humble-blueviolet.svg
-https://img.shields.io/badge/PyTorch-2.0%2B-red.svg
-https://img.shields.io/badge/Docker-Ready-2496ED.svg
 
 Conscious Compassionate Robotics for Healthcare & Rescue
 Where Artificial Consciousness Meets Embodied Compassion
