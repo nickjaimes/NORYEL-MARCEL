@@ -499,3 +499,13 @@ NORYEL MARCEL v2.0 has been validated through:
 ---
 
 © 2025 Nicolas E. Santiago | Saitama, Japan | Powered by DEEPSEEK AI Research Technology
+
+## Index
+
+The documents in this repository, in reading order:
+
+1. `1. NORYEL MARCEL v1.0`
+2. `2. NORYEL MARCEL v2.0`
+3. `3. COMPREHENSIVE TECHNICAL IMPLEMENTATION`
+4. `4. COMPREHENSIVE WHITEPAPER`
+5. `5. COMPLETE PROJECT PACKAGE`
